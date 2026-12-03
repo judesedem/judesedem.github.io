@@ -249,16 +249,16 @@ footer{text-align:center;padding:2rem;font-family:var(--mono);font-size:12px;col
 
   <div class="project-card">
     <div class="project-top">
-      <div class="project-title">Scheduler / Tracker / Timer API</div>
+      <div class="project-title">Reminder Scheduler API</div>
       <span class="project-status status-done">Completed</span>
     </div>
-    <p class="project-desc">A productivity backend that handles task creation, deadline management, timer-based work sessions, and status tracking. Built with a mobile-first API design — the backend was architected to serve a React Native frontend cleanly over JWT-authenticated endpoints.</p>
+    <p class="project-desc">A reminder scheduling backend built with Django REST Framework. Authenticated users create, update and delete their own reminders, set to run once, hourly, daily, weekly or monthly, and Django Q schedules each one as a background task.</p>
     <div class="project-challenge">
       <div class="ch-label">Key challenge</div>
-      <p>Designing the API contract to work well with a mobile client — handling authentication state, structuring responses for efficient mobile consumption, and managing task scheduling logic on the backend.</p>
+      <p>Scheduling recurring work outside the request cycle: calculating the next run time after a reminder fires and replacing the scheduled task when a reminder changes.</p>
     </div>
     <div class="project-tags">
-      <span class="tag">DRF</span><span class="tag">JWT Auth</span><span class="tag">SQLite</span><span class="tag">Django ORM</span><span class="tag">Mobile API</span>
+      <span class="tag">DRF</span><span class="tag">JWT Auth</span><span class="tag">Django Q</span><span class="tag">SQLite</span><span class="tag">Django ORM</span>
     </div>
     <div style="margin-top:12px;display:flex;gap:8px;">
       <a href="https://github.com/judesedem/AutoReminder" target="_blank" class="btn btn-secondary" style="font-size:11px;padding:5px 12px;">GitHub &rarr;</a>
